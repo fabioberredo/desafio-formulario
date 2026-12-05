@@ -1,0 +1,265 @@
+/* ===== Variáveis ===== */
+:root {
+  --azul: #2034a8;
+  --azul-borda: #1a8cff;
+  --laranja: #e8380d;
+  --vermelho-erro: #d9171c;
+  --texto: #222222;
+  --texto-suave: #555555;
+  --borda: #dcdcdc;
+  --branco: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--texto);
+  background: var(--branco);
+}
+
+/* ===== Layout geral: duas colunas ===== */
+.pagina {
+  display: flex;
+  min-height: 100vh;
+}
+
+.lado-form {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 24px;
+  background: var(--branco);
+}
+
+.lado-painel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  padding: 48px 24px;
+  background: var(--azul);
+}
+
+/* ===== Formulário ===== */
+.form {
+  width: 100%;
+  max-width: 364px;
+}
+
+.form__titulo {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.form__descricao {
+  font-size: 13px;
+  color: var(--texto-suave);
+  line-height: 1.5;
+  margin-bottom: 36px;
+}
+
+.form__subtitulo {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* ===== Campos ===== */
+.campo {
+  margin-bottom: 20px;
+}
+
+.campo label {
+  display: block;
+  font-size: 11px;
+  color: var(--texto-suave);
+  margin-bottom: 6px;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  height: 34px;
+  padding: 0 11px;
+  font-family: inherit;
+  font-size: 12px;
+  color: var(--texto);
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  outline: none;
+}
+
+.campo input::placeholder {
+  color: #9a9a9a;
+}
+
+.campo input:focus,
+.campo select:focus {
+  border-color: var(--azul);
+}
+
+.campo select {
+  appearance: none;
+  cursor: pointer;
+  /* seta do select */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M0 0l6 8 6-8z' fill='%23777'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+.campo__erro {
+  display: none;
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--vermelho-erro);
+}
+
+.campo--erro input,
+.campo--erro select {
+  border-color: var(--vermelho-erro);
+  border-width: 1.5px;
+}
+
+.campo--erro .campo__erro {
+  display: block;
+}
+
+/* ===== Termos ===== */
+.termos {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 28px 0 40px;
+}
+
+.termos input {
+  flex-shrink: 0;
+  width: 15px;
+  height: 15px;
+  margin-top: 3px;
+  accent-color: var(--laranja);
+  cursor: pointer;
+}
+
+.termos label {
+  font-size: 12px;
+  color: var(--texto-suave);
+  line-height: 1.6;
+}
+
+.termos a {
+  color: var(--laranja);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.termos a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Botões ===== */
+.botoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn {
+  height: 34px;
+  padding: 0 18px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.2s, background 0.2s;
+}
+
+.btn--contorno {
+  color: var(--laranja);
+  background: var(--branco);
+  border: 1px solid var(--laranja);
+}
+
+.btn--contorno:hover {
+  background: #fff3ef;
+}
+
+.btn--cheio {
+  color: var(--branco);
+  background: var(--laranja);
+  border: 1px solid var(--laranja);
+}
+
+.btn--cheio:hover {
+  opacity: 0.9;
+}
+
+/* ===== Painel azul ===== */
+.painel__moldura {
+  width: 100%;
+  max-width: 376px;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.painel__moldura img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--branco);
+}
+
+.logo__trilhas {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.logo__divisor {
+  width: 1px;
+  height: 28px;
+  background: var(--branco);
+}
+
+.logo__inova {
+  display: flex;
+  flex-direction: column;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.logo__inova small {
+  font-size: 8px;
+  font-weight: 500;
+  text-align: right;
+}
+
+@media (max-width: 800px) {
+  .lado-painel {
+    display: none;
+  }
+
+  .lado-form {
+    padding: 32px 20px;
+  }
+}

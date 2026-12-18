@@ -2,6 +2,10 @@
 
 Este repositório contém a solução desenvolvida para o desafio prático de criação de um Formulário de Inscrição do Programa Trilhas (INOVA Maranhão), com foco em estruturação semântica, organização visual e usabilidade em formulários web.
 
+🌐 Acesse o Projeto Online
+
+👉https://fabioberredo.github.io/desafio-formulario/
+
 🎯 Objetivo do Projeto
 
 Praticar a construção de interfaces reais utilizando HTML5 e CSS3, criando uma página de inscrição limpa, intuitiva e fiel à identidade visual proposta pelo programa. O desafio visa consolidar boas práticas de layout em tela dividida, hierarquia tipográfica, estilização de inputs e acessibilidade básica em formulários.
@@ -39,3 +43,4 @@ Botões Cancelar (estilo secundário/contorno) e Fazer inscrição (estilo prim�
 HTML5: Estruturação semântica de formulários (<form>, <label>, <input>, <select>, <button>).
 
 CSS3: Layout responsivo/flexível, espaçamentos, estados visuais de campos e estilização dos botões e painéis.
+
